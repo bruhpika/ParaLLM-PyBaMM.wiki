@@ -17,4 +17,4 @@
 | LG M50 PyProBE sample data | gitignored; license **UNRESOLVED**; ineligible for T6 validation |
 | Chen2020 original experimental traces | **UNRESOLVED / not present** |
 
-Full: [docs/DATA_PROVENANCE.md](https://github.com/bruhpika/ParaLLM/blob/main/docs/DATA_PROVENANCE.md).
+Full: [docs/DATA_PROVENANCE.md](https://github.com/bruhpika/ParaLLM-PyBaMM/blob/main/docs/DATA_PROVENANCE.md).

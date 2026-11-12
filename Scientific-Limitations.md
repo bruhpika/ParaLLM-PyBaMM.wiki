@@ -6,4 +6,4 @@
 - **Memory-without-evidence unsafe:** prov 0.000, false 0.275, abst 0.333 (unsupported claims).
 - Residual per-item errors + run-to-run variance; fixture/model/endpoint dependent. Scope: PyBaMM DFN Chen2020 (LG M50, 298.15 K), PyBaMM 26.8.0.0. P6–P8 not started.
 
-Full: [docs/SCIENTIFIC_LIMITATIONS.md](https://github.com/bruhpika/ParaLLM/blob/main/docs/SCIENTIFIC_LIMITATIONS.md).
+Full: [docs/SCIENTIFIC_LIMITATIONS.md](https://github.com/bruhpika/ParaLLM-PyBaMM/blob/main/docs/SCIENTIFIC_LIMITATIONS.md).

@@ -21,4 +21,4 @@ Run from a clone (configs/benchmarks live there). No API keys except optional LL
 ```bash
 .venv-ecosystem312/bin/python -m pytest -q   # 201 passed in release env
 ```
-Full: [docs/QUICKSTART.md](https://github.com/bruhpika/ParaLLM/blob/main/docs/QUICKSTART.md).
+Full: [docs/QUICKSTART.md](https://github.com/bruhpika/ParaLLM-PyBaMM/blob/main/docs/QUICKSTART.md).

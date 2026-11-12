@@ -17,4 +17,4 @@
 
 Retrieval required; memory-without-evidence emits **unsupported claims** (not a parameter source). Condition extraction is weak (inference forbidden). Synthetic/benchmark only — **not experimental validation**.
 
-Artifacts: [`results/p5/benchmark_v3/`](https://github.com/bruhpika/ParaLLM/tree/main/results/p5/benchmark_v3) · Full: [docs/BENCHMARK_RESULTS.md](https://github.com/bruhpika/ParaLLM/blob/main/docs/BENCHMARK_RESULTS.md).
+Artifacts: [`results/p5/benchmark_v3/`](https://github.com/bruhpika/ParaLLM-PyBaMM/tree/main/results/p5/benchmark_v3) · Full: [docs/BENCHMARK_RESULTS.md](https://github.com/bruhpika/ParaLLM-PyBaMM/blob/main/docs/BENCHMARK_RESULTS.md).

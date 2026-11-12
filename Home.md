@@ -1,7 +1,7 @@
 # ParaLLM Wiki
 
 **ParaLLM** — *Parameters, not a problem anymore (for [PyBaMM](https://pybamm.org)).*  
-Public beta `v0.1.0-beta.1` (research prototype) · [Repository](https://github.com/bruhpika/ParaLLM)
+Public beta `v0.1.0-beta.1` (research prototype) · [Repository](https://github.com/bruhpika/ParaLLM-PyBaMM)
 
 ParaLLM is an LLM-assisted, **provenance-grounded** framework for parameterization and inverse estimation of physics-based lithium-ion battery models on PyBaMM. The LLM is an evidence interpreter/orchestrator — **not** an oracle for electrochemical constants; numerics, unit conversion, physical checks, and simulation are deterministic.
 

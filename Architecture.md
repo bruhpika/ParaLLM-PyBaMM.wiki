@@ -13,4 +13,4 @@ reporting/               -> manifests & figures
 
 The LLM is an evidence interpreter/orchestrator, **not** an oracle for electrochemical constants. Extraction carries provenance and never silently invents values; LLM output never overwrites parameters without deterministic validation and explicit approval.
 
-Full: [docs/ARCHITECTURE.md](https://github.com/bruhpika/ParaLLM/blob/main/docs/ARCHITECTURE.md) · [repo structure](https://github.com/bruhpika/ParaLLM#repository-structure).
+Full: [docs/ARCHITECTURE.md](https://github.com/bruhpika/ParaLLM-PyBaMM/blob/main/docs/ARCHITECTURE.md) · [repo structure](https://github.com/bruhpika/ParaLLM-PyBaMM#repository-structure).
